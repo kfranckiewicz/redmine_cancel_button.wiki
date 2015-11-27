@@ -1,10 +1,10 @@
-= Redmine Cancel Button
+# Redmine Cancel Button
 
 Finally you can cancel the process update notes.
 Plugin was tested on version 2.3.4
 Supported languages(locales): from redmine core
 
-=== Plugin installation
+## Plugin installation
 
 Download the plugin from: 
 
